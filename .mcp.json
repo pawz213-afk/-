@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notebooklm": {
+      "command": "/usr/local/bin/notebooklm-mcp",
+      "args": []
+    }
+  }
+}
