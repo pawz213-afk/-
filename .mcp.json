@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "notebooklm": {
-      "command": "/usr/local/bin/notebooklm-mcp",
-      "args": []
+      "command": "python3",
+      "args": ["/home/user/-/notebooklm_mcp_entry.py"]
     }
   }
 }
