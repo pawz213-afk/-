@@ -3,6 +3,14 @@
     "notebooklm": {
       "command": "/usr/local/bin/notebooklm-mcp",
       "args": []
+    },
+    "obsidian": {
+      "command": "uvx",
+      "args": ["mcp-obsidian"],
+      "env": {
+        "OBSIDIAN_API_KEY": "${OBSIDIAN_API_KEY}",
+        "OBSIDIAN_HOST": "${OBSIDIAN_HOST:-https://127.0.0.1:27124}"
+      }
     }
   }
 }
